@@ -1,0 +1,209 @@
+{
+ "dopravní nehody s chodci": [
+  {
+   "title": "Nehody s účastí chodců",
+   "publisher": "Statutární město Brno",
+   "formats": [
+    "CSV",
+    "GEOJSON",
+    "JSON",
+    "KML",
+    "OCTET",
+    "TXT",
+    "XLS",
+    "ZIP"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F44992785%2F6ccc7b9817c0125115d7bfe5d7c16617"
+  },
+  {
+   "title": "Nehody v silniční dopravě",
+   "publisher": "Český statistický úřad",
+   "formats": [
+    "CSV",
+    "JSON"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00025593%2Ff40915f844c6fd08ef62b0550119718c"
+  },
+  {
+   "title": "Nehody v železniční dopravě",
+   "publisher": "Český statistický úřad",
+   "formats": [
+    "CSV",
+    "JSON"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00025593%2Fd30232b993affe446fca75bc9ad00816"
+  },
+  {
+   "title": "Dopravní nehody v ORP Most",
+   "publisher": "Statutární město Most",
+   "formats": [
+    "CSV",
+    "HTML",
+    "JSON",
+    "KML",
+    "ZIP"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00266094%2Fc19bf8c6bedf4550455e5badeaf7c5e1"
+  }
+ ],
+ "kvalita ovzduší měření": [
+  {
+   "title": "Kvalita ovzduší – předběžné údaje",
+   "publisher": "Český hydrometeorologický ústav",
+   "formats": [
+    "CSV"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00020699%2Fe9f431df0c3f104db5aaefedef31f35d"
+  },
+  {
+   "title": "Měření kvality ovzduší – ověřené údaje",
+   "publisher": "Český hydrometeorologický ústav",
+   "formats": [
+    "CSV"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00020699%2F7ca0252692f418f63d4a3ece47991726"
+  },
+  {
+   "title": "Předpověď kvality ovzduší",
+   "publisher": "Český hydrometeorologický ústav",
+   "formats": [
+    "JSON"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00020699%2F093ebcbdf19b4e8f854e6f27d5555d77"
+  },
+  {
+   "title": "Index kvality ovzduší – předběžná data",
+   "publisher": "Český hydrometeorologický ústav",
+   "formats": [
+    "CSV"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00020699%2Fef8b1463f45852c276e069fd4e93924c"
+  }
+ ],
+ "nezaměstnanost v obcích": [
+  {
+   "title": "Nezaměstnanost v obcích Moravskoslezského kraje",
+   "publisher": "Moravskoslezský kraj",
+   "formats": [
+    "CSV",
+    "GEOJSON",
+    "JSON",
+    "KML",
+    "OCTET",
+    "TXT",
+    "XLS",
+    "ZIP"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F70890692%2Fa131020413133d7280e3da5ace5f2ed6"
+  },
+  {
+   "title": "Nezaměstnaní",
+   "publisher": "Český statistický úřad",
+   "formats": [
+    "CSV",
+    "JSON"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00025593%2Ff18c6f925528ee26b34a1536b03cb5e5"
+  },
+  {
+   "title": "Obecná míra nezaměstnanosti (%)",
+   "publisher": "Český statistický úřad",
+   "formats": [
+    "CSV",
+    "JSON"
+   ],
+   "access": "table",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00025593%2Ff8c4f675a875dd5f03cf4772c0e70482"
+  },
+  {
+   "title": "Uchazeči o zaměstnání dosažitelní a podíl nezaměstnaných osob podle … [bude ukončeno v roce …]",
+   "publisher": "Český statistický úřad",
+   "formats": [
+    "CSV",
+    "ZIP"
+   ],
+   "access": "table",
+   "kind": "family",
+   "member_count": 9,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00025593%2Fb5c4d539f03a208340bb4479a4647bea"
+  }
+ ],
+ "jízdní řády MHD": [
+  {
+   "title": "Jízdní řády PID",
+   "publisher": "Regionální organizátor pražské integrované dopravy (ROPID)",
+   "formats": [
+    "GTFS"
+   ],
+   "access": "archive",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F60437359%2F6428cf9482dcd5d3633a4a0c89adec4d"
+  },
+  {
+   "title": "Jízdní řády PMDP",
+   "publisher": "Statutární město Plzeň",
+   "formats": [
+    "JSON"
+   ],
+   "access": "api",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F00075370%2Fa4d3e3f723eb8f364703e3de464f59c8"
+  },
+  {
+   "title": "Jízdní řády veřejné drážní osobní dopravy na dráze regionální a celostátní",
+   "publisher": "Ministerstvo dopravy",
+   "formats": [
+    "XML"
+   ],
+   "access": "xml",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F66003008%2F1463646398"
+  },
+  {
+   "title": "Jízdní řády veřejné drážní osobní dopravy na dráze regionální a celostátní",
+   "publisher": "Ministerstvo dopravy",
+   "formats": [
+    "XML"
+   ],
+   "access": "xml",
+   "kind": "dataset",
+   "member_count": 0,
+   "catalog_url": "https://data.gov.cz/datová-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F66003008%2F1224193768"
+  }
+ ]
+}
